@@ -150,6 +150,36 @@ combos {
             key-positions = <14 13>;
             layers = <0>;
         };
+
+        exclamation {
+            bindings = <&kp EXCL>;
+            key-positions = <1 2>;
+            layers = <0>;
+        };
+
+        at {
+            bindings = <&kp AT>;
+            key-positions = <25 26>;
+            layers = <0>;
+        };
+
+        pound {
+            bindings = <&kp HASH>;
+            key-positions = <28 29>;
+            layers = <0>;
+        };
+
+        percent {
+            bindings = <&kp PRCNT>;
+            key-positions = <4 5>;
+            layers = <0>;
+        };
+
+        caret {
+            bindings = <&kp CARET>;
+            key-positions = <6 7>;
+            layers = <0>;
+        };
     };
 
         keymap {
