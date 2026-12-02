@@ -16,6 +16,7 @@
         bindings = <BINDINGS>; \
         timeout-ms = <MY_COMBO_TIMEOUT>; \
         key-positions = <KEYPOS>; \
+        layers = <0>; \
     };
         
 / {
