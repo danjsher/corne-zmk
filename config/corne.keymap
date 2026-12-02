@@ -25,26 +25,11 @@ combos {
 
         COMBO(dquote, &kp DQT, 32 33)
 
-        cpslck {
-            bindings = <&kp CAPSLOCK>;
-            key-positions = <24 35>;
-            timeout-ms = <50>;
-            layers = <0>;
-        };
+        COMBO(cpslck, &kp CAPSLOCK, 24 25)
 
-        parentheses_left {
-            bindings = <&kp LEFT_PARENTHESIS>;
-            key-positions = <16 15>;
-            timeout-ms = <50>;
-            layers = <0>;
-        };
+        COMBO(parenthesis_left, &kp LEFT_PARENTHESIS)
 
-        parentheses_right {
-            bindings = <&kp RIGHT_PARENTHESIS>;
-            key-positions = <19 20>;
-            timeout-ms = <50>;
-            layers = <0>;
-        };
+        COMBO(parenthesis_right, &kp RIGHT_PARENTHESIS)
 
         bracket_left {
             bindings = <&kp LEFT_BRACKET>;
