@@ -9,44 +9,53 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/pointing.h>
 
+#define MY_COMBO_TIMEOUT 35
+
+#define COMBO(NAME, BINDINGS, KEYPOS) \
+    combo_##NAME { \
+        bindings = <BINDINGS>; \
+        timeout-ms = <MY_COMBO_TIMEOUT>; \
+        key-positions = <KEYPOS>; \
+    };
+        
 / {
 combos {
         compatible = "zmk,combos";
 
-        doublequote {
-            bindings = <&kp DQT>;
-            key-positions = <32 33>;
-            timeout-ms = <50>;
-            layers = <0>;
-        };
+        COMBO(dquote, &kp DQT, 32 33)
 
         cpslck {
             bindings = <&kp CAPSLOCK>;
             key-positions = <24 35>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
         parentheses_left {
             bindings = <&kp LEFT_PARENTHESIS>;
             key-positions = <16 15>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
         parentheses_right {
             bindings = <&kp RIGHT_PARENTHESIS>;
             key-positions = <19 20>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
         bracket_left {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <3 4>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
         bracket_right {
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <8 7>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
