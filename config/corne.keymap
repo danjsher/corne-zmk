@@ -23,30 +23,62 @@
     combos {
         compatible = "zmk,combos";
 
-        COMBO(dquote, &kp DQT, 32 33)
-        COMBO(cpslck, &kp CAPSLOCK, 24 25)
-        COMBO(parenthesis_left, &kp LEFT_PARENTHESIS, 15 16)
-        COMBO(parenthesis_right, &kp RIGHT_PARENTHESIS, 19 20)
-        COMBO(bracket_left, &kp LEFT_BRACKET, 3 4)
-        COMBO(bracket_right, &kp RIGHT_BRACKET, 8 7)
-        COMBO(quote, &kp SQT, 20 21)
-        COMBO(grave, &kp GRAVE, 15 14)
-        COMBO(brace_left, &kp LEFT_BRACE, 27 28)
-        COMBO(brace_right, &kp RIGHT_BRACE, 31 32)
+        // ==========================================
+        // LEFT HALF
+        // ==========================================
+
+        // Top Row (Keys 0 - 5)
         COMBO(less_than, &kp LESS_THAN, 2 3)
-        COMBO(bigger_than, &kp GREATER_THAN, 8 9)
-        COMBO(hyphen, &kp MINUS, 28 31)
-        COMBO(plus, &kp PLUS, 4 7)
-        COMBO(equal, &kp EQUAL, 16 19)
-        COMBO(pipe, &kp PIPE, 27 26)
-        COMBO(astrsk, &kp ASTERISK, 3 8)
-        COMBO(dollar, &kp DOLLAR, 15 20)
-        COMBO(excl, &kp EXCL, 27 32)
-        COMBO(ampersand, &kp AMPERSAND, 17 18)
-        COMBO(underscore, &kp UNDERSCORE, 29 30)
-        COMBO(backslash, &kp BACKSLASH, 21 22)
+        COMBO(bracket_left, &kp LEFT_BRACKET, 3 4)
+
+        // Middle Row (Keys 12 - 17)
         COMBO(tilde, &kp TILDE, 14 13)
+        COMBO(grave, &kp GRAVE, 15 14)
+        COMBO(parenthesis_left, &kp LEFT_PARENTHESIS, 15 16)
+
+        // Bottom Row (Keys 24 - 29)
+        COMBO(cpslck, &kp CAPSLOCK, 24 25)
+        COMBO(pipe, &kp PIPE, 27 26)
+        COMBO(brace_left, &kp LEFT_BRACE, 27 28)
+
+
+        // ==========================================
+        // RIGHT HALF
+        // ==========================================
+
+        // Top Row (Keys 6 - 11)
+        COMBO(bracket_right, &kp RIGHT_BRACKET, 8 7)
+        COMBO(bigger_than, &kp GREATER_THAN, 8 9)
+
+        // Middle Row (Keys 18 - 23)
+        COMBO(parenthesis_right, &kp RIGHT_PARENTHESIS, 19 20)
+        COMBO(quote, &kp SQT, 20 21)
+        COMBO(backslash, &kp BACKSLASH, 21 22)
+
+        // Bottom Row (Keys 30 - 35)
+        COMBO(brace_right, &kp RIGHT_BRACE, 31 32)
+        COMBO(dquote, &kp DQT, 32 33)
+
+
+        // ==========================================
+        // CROSS-HALF / SYMMETRIC
+        // ==========================================
+
+        // Top Row
+        COMBO(astrsk, &kp ASTERISK, 3 8)
+        COMBO(plus, &kp PLUS, 4 7)
+
+        // Middle Row
+        COMBO(dollar, &kp DOLLAR, 15 20)
+        COMBO(equal, &kp EQUAL, 16 19)
+        COMBO(ampersand, &kp AMPERSAND, 17 18)
+
+        // Bottom Row
+        COMBO(excl, &kp EXCL, 27 32)
+        COMBO(hyphen, &kp MINUS, 28 31)
+        COMBO(underscore, &kp UNDERSCORE, 29 30)
     };
+};
 
     keymap {
         compatible = "zmk,keymap";
