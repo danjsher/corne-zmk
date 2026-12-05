@@ -9,12 +9,24 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/pointing.h>
 
-#define MY_COMBO_TIMEOUT 35
+#define COMBO_TIMEOUT 35
+#define SYM_COMBO_TIMEOUT 50
 
 #define COMBO(NAME, BINDINGS, KEYPOS) \
     combo_##NAME { \
         bindings = <BINDINGS>; \
-        timeout-ms = <MY_COMBO_TIMEOUT>; \
+        timeout-ms = <COMBO_TIMEOUT>; \
+        key-positions = <KEYPOS>; \
+        layers = <0>; \
+    };
+
+// The symmetrical combos are a little bit 
+// harder to hit this is a macro with a dedicated
+// timeout for those combos to make it easier
+#define SYM_COMBO(NAME, BINDINGS, KEYPOS) \
+    combo_##NAME { \
+        bindings = <BINDINGS>; \
+        timeout-ms = <SYM_COMBO_TIMEOUT>; \
         key-positions = <KEYPOS>; \
         layers = <0>; \
     };
@@ -66,18 +78,18 @@
         // ==========================================
 
         // Top Row
-        COMBO(astrsk, &kp ASTERISK, 3 8)
-        COMBO(plus, &kp PLUS, 4 7)
+        SYM_COMBO(astrsk, &kp ASTERISK, 3 8)
+        SYM_COMBO(plus, &kp PLUS, 4 7)
 
         // Middle Row
-        COMBO(dollar, &kp DOLLAR, 15 20)
-        COMBO(equal, &kp EQUAL, 16 19)
-        COMBO(ampersand, &kp AMPERSAND, 17 18)
+        SYM_COMBO(dollar, &kp DOLLAR, 15 20)
+        SYM_COMBO(equal, &kp EQUAL, 16 19)
+        SYM_COMBO(ampersand, &kp AMPERSAND, 17 18)
 
         // Bottom Row
-        COMBO(excl, &kp EXCL, 27 32)
-        COMBO(hyphen, &kp MINUS, 28 31)
-        COMBO(underscore, &kp UNDERSCORE, 29 30)
+        SYM_COMBO(excl, &kp EXCL, 27 32)
+        SYM_COMBO(hyphen, &kp MINUS, 28 31)
+        SYM_COMBO(underscore, &kp UNDERSCORE, 29 30)
     };
 
     keymap {
