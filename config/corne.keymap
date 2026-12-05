@@ -78,7 +78,6 @@
         COMBO(hyphen, &kp MINUS, 28 31)
         COMBO(underscore, &kp UNDERSCORE, 29 30)
     };
-};
 
     keymap {
         compatible = "zmk,keymap";
