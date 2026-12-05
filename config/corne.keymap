@@ -58,6 +58,7 @@
         // Bottom Row (Keys 30 - 35)
         COMBO(brace_right, &kp RIGHT_BRACE, 31 32)
         COMBO(dquote, &kp DQT, 32 33)
+        COMBO(cmd, &kp LGUI, 33 34)
 
 
         // ==========================================
